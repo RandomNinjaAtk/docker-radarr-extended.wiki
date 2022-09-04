@@ -1,5 +1,3 @@
-Script information:
-
 ### Location: 
 /config/extended/scripts/QueueCleaner.bash
 
