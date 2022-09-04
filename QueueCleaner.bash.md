@@ -1,0 +1,9 @@
+Script information:
+
+Location: /config/extended/scripts/QueueCleaner.bash
+
+Schedule: Runs every 15 minutes
+
+Purpose:
+
+Downloads that fail to auto-import by Radarr are considered to be stuck, the script will use Radarr's built in function to remove the stuck download from the queue and add it to the blocklist. This allows Radarr to perform a new search for the item.
