@@ -1,4 +1,4 @@
-### Advance Settings
+### Advanced Settings
 
 A template is provided for easy installation in the Community Applications Store, however, the template comes with built in CPU/RAM/Log limits:<br />
 `--cpus=1 --memory=1G --log-opt max-size=50m`
