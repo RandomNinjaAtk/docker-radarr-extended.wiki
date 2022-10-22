@@ -2,7 +2,7 @@
 /config/extended/scripts/AutoExtras.bash
 
 ### Schedule
-Runs after container start, and then every 6 hours...
+Runs after container start, and then every 24 hours...
 
 ### Log File Location
 /config/logs/AutoExtras.txt (Viewable from within Radarr Web Interface, under "System" -> "Log Files")
