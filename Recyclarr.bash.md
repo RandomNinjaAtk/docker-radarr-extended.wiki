@@ -14,3 +14,6 @@ A large community maintains and works on [TRaSH-Guides](https://trash-guides.inf
 
 ### Config File for customization:
 /config/extended/configs/recyclarr.yaml (edit this file to change recyclarr's behavior, the one provided.
+
+### Sample Custom Configs from [TRaSH-Guides](https://trash-guides.info/)
+https://trash-guides.info/Recyclarr/recyclarr-configs/#collection-of-recyclarr-configs
